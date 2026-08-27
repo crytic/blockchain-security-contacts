@@ -71,6 +71,7 @@ This document is a work in progress. We're happy to accept feedback, questions, 
 | Compound Finance | | security@compound.finance | |
 | Connext | | support@connext.network | |
 | Cozy Finance | | security@cozy.finance | |
+| CRX | [Snowtrace (Avalanche Fuji)](https://testnet.snowtrace.io/address/0x60fa9d6d5c4de1b6083ed1727be9f419d3858c56) | contact@crxfx.com | [Website](https://crxfx.com) |
 | Decentraland | | | [Bug bounty](https://decentraland.org/security/) |
 | Decentralized Vulnerability Platform | | service@dvpnet.io | |
 | Democracy Earth | | hello@democracy.earth | |
